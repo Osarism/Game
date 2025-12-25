@@ -1,0 +1,37 @@
+:root {
+  --bg: #0b0b0f;
+  --panel: #15151c;
+  --text: #f5f3e8;
+  --gold: #d4af37;
+  --gold-dim: #7a6b2e;
+  --border: #2a2a32;
+  --danger: #b34848;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Inter", "Noto Sans JP", sans-serif;
+}
+
+button {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--gold);
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s;
+}
+
+button:hover {
+  background: rgba(212, 175, 55, 0.12);
+}
+
+button:disabled {
+  border-color: var(--border);
+  color: #777;
+  cursor: not-allowed;
+  background: #121218;
+}
